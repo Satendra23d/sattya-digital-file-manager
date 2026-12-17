@@ -1,0 +1,6 @@
+{
+  "name": "SATTYA ENTERPRISES – Digital File Manager",
+  "description": "A modern, responsive personal cloud-based digital file management system for SATTYA ENTERPRISES supporting PDF, Images, Videos, Audio, and Documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
